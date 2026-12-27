@@ -40,4 +40,4 @@ The project aims to transform customer data into meaningful business insights by
 
 ## Dashboard Preview
 
-![Customer Churn Dashboard](customer_churn_dashboard.png)
+![Customer Churn Dashboard](churn-dashboard.png)
